@@ -12,7 +12,7 @@
         "spryker/user": "^3.14.1"
     },
     "require-dev": {
-        "spryker/code-sniffer": "^0.17.18",
+        "spryker/code-sniffer": "*",
         "spryker/company": "^1.5.0"
     },
     "suggest": {
@@ -37,10 +37,13 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-master": "1.0.x-dev"
+            "dev-main": "1.0.x-dev"
         }
     },
     "config": {
-        "sort-packages": true
+        "sort-packages": true,
+        "allow-plugins": {
+            "dealerdirect/phpcodesniffer-composer-installer": true
+        }
     }
 }
